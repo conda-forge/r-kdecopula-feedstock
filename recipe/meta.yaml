@@ -3,7 +3,7 @@
 
 package:
   name: r-kdecopula
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7e1843e28d6103d9e19e7d7991eb6c798746bfe39d9d7b9e035ab16b73c67cb6
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
